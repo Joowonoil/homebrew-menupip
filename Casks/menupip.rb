@@ -1,6 +1,6 @@
 cask "menupip" do
   version "1.0.0"
-  sha256 "777b71245b3bf20ebe052bba998905f41b86d3fe1ab4ceab98d7183f262c8904"
+  sha256 "2fe563c17d16c0f7626070afda5e1f8438faf578fe2f130847f0793aaaa654d0"
 
   url "https://github.com/Joowonoil/MenuPiP/releases/download/v#{version}/MenuPiP.dmg",
       verified: "github.com/Joowonoil/MenuPiP/"
